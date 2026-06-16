@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UET Mardan</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f4f7fb;
+}
+
+/* NAVBAR */
+
+nav{
+background:#002147;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+position:sticky;
+top:0;
+}
+
+.logo{
+display:flex;
+align-items:center;
+color:white;
+font-size:22px;
+font-weight:bold;
+}
+
+.logo img{
+width:55px;
+margin-right:10px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+nav ul li a:hover{
+color:#ffcc00;
+}
+
+/* HERO */
+
+.hero{
+height:500px;
+background:url('images/banner.png');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.55);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.btn{
+background:#ffcc00;
+padding:12px 25px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+border-radius:5px;
+}
+
+/* SECTION */
+
+section{
+padding:60px 80px;
+}
+
+.section-title{
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+color:#002147;
+}
+
+/* DEPARTMENTS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* NEWS */
+
+.news-card{
+background:white;
+padding:20px;
+border-left:5px solid #002147;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* QEC */
+
+.qec{
+background:#002147;
+color:white;
+text-align:center;
+padding:70px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+background:#eef3fa;
+}
+
+/* FOOTER */
+
+footer{
+background:#00152f;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+<img src="images/logo.png" alt="UET Mardan Logo">
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#dept">Departments</a></li>
+<li><a href="#news">News</a></li>
+<li><a href="#qec">QEC</a></li>
+<li><a href="#academics">Academics</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>University of Engineering & Technology Mardan</h1>
+<p>Leading Innovation, Research and Excellence</p>
+<a href="#" class="btn">Apply Now</a>
+</div>
+
+</section>
+
+<!-- DEPARTMENTS -->
+
+<section id="dept">
+
+<h2 class="section-title">Departments</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+<h3>Software Engineering</h3>
+<p>Modern computing and software development.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<h3>Electrical Engineering</h3>
+<p>Power systems and electronics.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+<h3>Civil Engineering</h3>
+<p>Infrastructure and construction technology.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758">
+<h3>Mechanical Engineering</h3>
+<p>Machines, design and manufacturing.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- NEWS -->
+
+<section id="news">
+
+<h2 class="section-title">Latest News</h2>
+
+<div class="cards">
+
+<div class="news-card">
+<h3>Admissions Open 2026</h3>
+<p>Applications are now open for Fall Semester.</p>
+</div>
+
+<div class="news-card">
+<h3>Research Conference</h3>
+<p>International conference scheduled next month.</p>
+</div>
+
+<div class="news-card">
+<h3>Scholarships Announced</h3>
+<p>Merit scholarships available for deserving students.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- QEC -->
+
+<section id="qec" class="qec">
+
+<h2>Quality Enhancement Cell (QEC)</h2>
+
+<br>
+
+<p>
+Ensuring quality education, continuous improvement,
+and academic excellence through assessment and evaluation.
+</p>
+
+</section>
+
+<!-- ACADEMICS -->
+
+<section id="academics">
+
+<h2 class="section-title">Academics</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Undergraduate Programs</h3>
+<p>BS Software, Electrical, Civil and Mechanical Engineering.</p>
+</div>
+
+<div class="card">
+<h3>Graduate Programs</h3>
+<p>MS and PhD programs in multiple disciplines.</p>
+</div>
+
+<div class="card">
+<h3>Research Centers</h3>
+<p>Promoting innovation and advanced research.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<p>Email: info@uetmardan.edu.pk</p>
+<p>Phone: +92-937-000000</p>
+<p>Mardan, Khyber Pakhtunkhwa, Pakistan</p>
+
+</section>
+
+<footer>
+
+© 2026 UET Mardan | Designed for HCI Assignment
+
+</footer>
+
+</body>
+</html>
